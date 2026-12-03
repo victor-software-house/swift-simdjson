@@ -2,7 +2,7 @@
 
 [simdjson](https://github.com/simdjson/simdjson) as a Swift package.
 
-The repository holds no simdjson source.
+The repository contains no simdjson source.
 `simdjson/` is a git submodule pinned to an upstream release tag,
 and the `simdjson` library target compiles that release's single-header amalgamation, `singleheader/simdjson.cpp`.
 SwiftPM checks the submodule out with the package.
